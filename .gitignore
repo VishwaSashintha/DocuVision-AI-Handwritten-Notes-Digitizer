@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Credentials & Sensitive Files
+*firebase-adminsdk*.json
+*.pem
+*.key
+serviceAccountKey.json
+.env.local
+.env.*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Antigravity & AI agent cache
+.gemini/
+.agents/

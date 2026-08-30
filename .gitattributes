@@ -1,0 +1,7 @@
+model/My_Ultimate_Model/data/* filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+
+# Treat credential JSON as binary to prevent CRLF corruption of private keys
+*firebase-adminsdk*.json -text
+*.pem -text
+*.key -text
